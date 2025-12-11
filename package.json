@@ -1,0 +1,14 @@
+{
+  "name": "auth-failure-ctf",
+  "version": "1.0.0",
+  "description": "CTF-style web app demonstrating authentication failure (broken login logic)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-session": "^1.18.0",
+    "path": "^0.12.7"
+  }
+}
